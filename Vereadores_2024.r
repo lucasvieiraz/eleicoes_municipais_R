@@ -7,6 +7,21 @@ dados_2024 <- read_delim(
     locale = locale(encoding = "Latin1")
 )
 
+prefeitos_2024 <- dados_2024 %>%
+    filter(
+        NM_MUNICIPIO == "MARIPÁ DE MINAS",
+        DS_CARGO == "Prefeito"
+    ) %>%
+    select(
+        NM_CANDIDATO,
+        SG_PARTIDO,
+        NR_PARTIDO,
+        NM_COLIGACAO,
+        DS_COMPOSICAO_COLIGACAO
+    )
+
+View(prefeitos_2024)
+
 vereadores_2024 <- dados_2024 %>%
     filter(
         NM_MUNICIPIO == "MARIPÁ DE MINAS",

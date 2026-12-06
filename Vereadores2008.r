@@ -7,6 +7,21 @@ dados_2008 <- read_delim(
     locale = locale(encoding = "Latin1")
 )
 
+prefeitos_2008 <- dados_2008 %>%
+    filter(
+        NM_MUNICIPIO == "MARIPÁ DE MINAS",
+        DS_CARGO == "Prefeito"
+    ) %>%
+    select(
+        NM_CANDIDATO,
+        SG_PARTIDO,
+        NR_PARTIDO,
+        NM_COLIGACAO,
+        DS_COMPOSICAO_COLIGACAO
+    )
+
+View(prefeitos_2008)
+
 vereadores_2008 <- dados_2008 %>%
     filter(
         NM_MUNICIPIO == "MARIPÁ DE MINAS",

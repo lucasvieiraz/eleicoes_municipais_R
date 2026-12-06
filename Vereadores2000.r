@@ -7,6 +7,20 @@ dados_2000 <- read_delim(
   locale = locale(encoding = "Latin1")
 )
 
+prefeitos_2000 <- dados_2000 %>%
+    filter(
+        NM_MUNICIPIO == "MARIPA DE MINAS",
+        DS_CARGO == "Prefeito"
+    ) %>%
+    select(
+        NM_CANDIDATO,
+        SG_PARTIDO,
+        NR_PARTIDO,
+        NM_COLIGACAO,
+        DS_COMPOSICAO_COLIGACAO
+    )
+
+View(prefeitos_2000)
 
 vereadores_2000 <- dados_2000 %>%
   filter(
