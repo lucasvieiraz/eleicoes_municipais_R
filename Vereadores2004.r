@@ -47,3 +47,49 @@ tabela_coligacaoes <- Vereadores_eleitos_2004 %>%
     arrange(desc(ANO_ELEICAO))
 
 View(tabela_coligacaoes)
+
+
+library(ggplot2)
+
+grafico_2004 <- Vereadores_eleitos_2004 %>%
+
+  count(
+    NM_COLIGACAO,
+    DS_COMPOSICAO_COLIGACAO,
+    name = "NUM_VEREADORES"
+  ) %>%
+
+  mutate(
+    COLIGACAO = paste(
+      NM_COLIGACAO,
+      DS_COMPOSICAO_COLIGACAO,
+      sep = "\n"
+    )
+  ) %>%
+
+  ggplot(aes(
+    x = COLIGACAO,
+    y = NUM_VEREADORES
+  )) +
+
+  geom_col() +
+
+  labs(
+    title = "Número de vereadores eleitos por coligação - 2004",
+    subtitle = "Maripá de Minas - MG",
+    x = "Coligação e composição partidária",
+    y = "Número de vereadores eleitos"
+  ) +
+
+  theme_minimal() +
+
+  theme(
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1,
+      size = 8
+    )
+  )
+
+
+grafico_2004

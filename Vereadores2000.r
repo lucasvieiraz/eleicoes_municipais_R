@@ -55,6 +55,51 @@ tabela_coligacoes <- vereadores_eleitos_2000 %>%
     DS_COMPOSICAO_COLIGACAO,
     name = "NUM_VEREADORES"
   ) %>%
-  arrange(ANO_ELEICAO)
+  arrange(desc(NUM_VEREADORES))
 
 View(tabela_coligacoes)
+
+library(ggplot2)
+
+grafico_2000 <- vereadores_eleitos_2000 %>%
+
+  count(
+    NM_COLIGACAO,
+    DS_COMPOSICAO_COLIGACAO,
+    name = "NUM_VEREADORES"
+  ) %>%
+
+  mutate(
+    COLIGACAO = paste(
+      NM_COLIGACAO,
+      DS_COMPOSICAO_COLIGACAO,
+      sep = "\n"
+    )
+  ) %>%
+
+  ggplot(aes(
+    x = COLIGACAO,
+    y = NUM_VEREADORES
+  )) +
+
+  geom_col() +
+
+  labs(
+    title = "Número de vereadores eleitos por coligação - 2000",
+    subtitle = "Maripá de Minas - MG",
+    x = "Coligação e composição partidária",
+    y = "Número de vereadores eleitos"
+  ) +
+
+  theme_minimal() +
+
+  theme(
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1,
+      size = 8
+    )
+  )
+
+# Exibir gráfico
+grafico_2000
