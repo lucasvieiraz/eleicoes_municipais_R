@@ -17,7 +17,8 @@ prefeitos_2020 <- dados_2020 %>%
         SG_PARTIDO,
         NR_PARTIDO,
         NM_COLIGACAO,
-        DS_COMPOSICAO_COLIGACAO
+        DS_COMPOSICAO_COLIGACAO,
+        QT_VOTOS_NOMINAIS
     )
 
 View(prefeitos_2020)

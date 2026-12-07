@@ -17,7 +17,8 @@ prefeitos_2016 <- dados_2016 %>%
         SG_PARTIDO,
         NR_PARTIDO,
         NM_COLIGACAO,
-        DS_COMPOSICAO_COLIGACAO
+        DS_COMPOSICAO_COLIGACAO,
+        QT_VOTOS_NOMINAIS
     )
 
 View(prefeitos_2016)
