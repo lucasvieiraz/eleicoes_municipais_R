@@ -2,8 +2,8 @@
 
 ## Eleições de 1996
 
-- Walter Trezza (PSC) - **Eleito** 932 Votos
-- Cristina Dorothea (PMDB) 675 Votos
+- Walter Trezza (PSC - PTB/PFL) - **Eleito** 932 Votos
+- Cristina Dorothea (PMDB - PPB) 675 Votos
 - Paulo Fernando (PSDB) 145 Votos
   
 **Candidatos e coligações:**
