@@ -13,7 +13,7 @@
 **Candidatos e coligações:**
 
 - Antonio Torres (PMDB)
-- Walter Trezza (PTB — PPB/PDT/PFL/PSDB) — **Eleito**
+- Walter Trezza (PDT — PPB/PDT/PFL/PSDB) — **Eleito**
 
 **Composição do Legislativo:**
 
