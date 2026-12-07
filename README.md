@@ -12,8 +12,8 @@
 
 **Candidatos e coligações:**
 
-- Antonio Torres (PMDB)
-- Walter Trezza (PDT — PPB/PDT/PFL/PSDB) — **Eleito**
+- Antonio Torres (PMDB) 868 Votos
+- Walter Trezza (PDT — PPB/PDT/PFL/PSDB) — **Eleito** 1092 Votos
 
 **Composição do Legislativo:**
 
